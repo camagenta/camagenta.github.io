@@ -19,7 +19,7 @@ import csv
 import re
 import sys
 import unicodedata
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -58,10 +58,14 @@ def yaml_str(s: str) -> str:
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
+WIB = timezone(timedelta(hours=7))
+
+
 def parse_date(s: str) -> datetime:
+    """Tanggal di ekspor LinkedIn dalam UTC; dikonversi ke WIB."""
     for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%m/%d/%y, %I:%M %p", "%Y-%m-%d"):
         try:
-            return datetime.strptime(s.strip(), fmt)
+            return datetime.strptime(s.strip(), fmt).replace(tzinfo=timezone.utc).astimezone(WIB)
         except ValueError:
             pass
     raise ValueError(f"format tanggal tidak dikenali: {s!r}")
@@ -101,7 +105,7 @@ def main() -> int:
             fm = [
                 "---",
                 f"title: {yaml_str(title)}",
-                f"date: {dt:%Y-%m-%dT%H:%M:%S}+07:00",
+                f"date: {dt.isoformat()}",
                 f"draft: {'false' if args.publish else 'true'}",
                 f"tags: [{', '.join(yaml_str(t) for t in tags)}]",
                 'categories: ["LinkedIn"]',
