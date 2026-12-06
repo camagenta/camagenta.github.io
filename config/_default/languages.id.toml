@@ -1,0 +1,26 @@
+disabled = false
+locale = "id"
+label = "Indonesia"
+weight = 1
+title = "Kurnia Adhiwibowo"
+
+[params]
+  displayName = "ID"
+  isoCode = "id"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Portofolio dan catatan Kurnia Adhiwibowo — otomasi, bot, dan aplikasi web untuk komunitas dan instansi."
+  copyright = "© Kurnia Adhiwibowo"
+
+[params.author]
+  name = "Kurnia Adhiwibowo"
+  # image = "img/foto.jpg"   # taruh foto di assets/img/foto.jpg lalu aktifkan baris ini
+  headline = "Membangun otomasi, bot, dan aplikasi web yang memudahkan pekerjaan sehari-hari"
+  bio = "Kurnia Adhiwibowo — developer dan pegiat otomasi."
+  links = [
+    { github = "https://github.com/camagenta" },
+    # Isi URL profil Anda lalu hapus tanda # di depannya:
+    # { linkedin = "https://linkedin.com/in/USERNAME" },
+    # { threads = "https://www.threads.net/@USERNAME" },
+    # { facebook = "https://facebook.com/USERNAME" },
+  ]
