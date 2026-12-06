@@ -9,14 +9,14 @@ title = "Kurnia Adhiwibowo"
   isoCode = "id"
   rtl = false
   dateFormat = "2 January 2006"
-  description = "Portofolio dan catatan Kurnia Adhiwibowo — otomasi, bot, dan aplikasi web untuk komunitas dan instansi."
+  description = "Portofolio dan catatan Kurnia Adhiwibowo — Pranata Komputer Ahli Muda di Pusdiklat BPS, fasilitator pelatihan, dan pembangun otomasi."
   copyright = "© Kurnia Adhiwibowo"
 
 [params.author]
   name = "Kurnia Adhiwibowo"
   # image = "img/foto.jpg"   # taruh foto di assets/img/foto.jpg lalu aktifkan baris ini
-  headline = "Membangun otomasi, bot, dan aplikasi web yang memudahkan pekerjaan sehari-hari"
-  bio = "Kurnia Adhiwibowo — developer dan pegiat otomasi."
+  headline = "Pranata Komputer Ahli Muda · Pusdiklat BPS · Fasilitator & pembangun otomasi"
+  bio = "Pranata Komputer Ahli Muda di Pusdiklat BPS. Fasilitator pelatihan, pembangun bot dan otomasi."
   links = [
     { linkedin = "https://id.linkedin.com/in/kurniaadhi" },
     { github = "https://github.com/camagenta" },
