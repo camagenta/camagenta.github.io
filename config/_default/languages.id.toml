@@ -18,9 +18,9 @@ title = "Kurnia Adhiwibowo"
   headline = "Membangun otomasi, bot, dan aplikasi web yang memudahkan pekerjaan sehari-hari"
   bio = "Kurnia Adhiwibowo — developer dan pegiat otomasi."
   links = [
+    { linkedin = "https://id.linkedin.com/in/kurniaadhi" },
     { github = "https://github.com/camagenta" },
-    # Isi URL profil Anda lalu hapus tanda # di depannya:
-    # { linkedin = "https://linkedin.com/in/USERNAME" },
-    # { threads = "https://www.threads.net/@USERNAME" },
-    # { facebook = "https://facebook.com/USERNAME" },
+    { threads = "https://www.threads.com/@camagenta" },
+    { instagram = "https://www.instagram.com/camagenta" },
+    { facebook = "https://web.facebook.com/kurnia" },
   ]
